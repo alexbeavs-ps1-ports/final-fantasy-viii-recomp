@@ -5,6 +5,7 @@
   "repo": "alexbeavs-ps1-ports/final-fantasy-viii-recomp",
   "start": {
     "program": ["Final_Fantasy_VIII_Recompiled.exe", "Final_Fantasy_VIII_Recompiled"],
+    "args": ["--launcher"],
     "opens": "launcher"
   },
   "saves": ["{install}/saves"],
